@@ -1,0 +1,21 @@
+body{
+    background: linear-gradient(150deg, aqua, blue);
+}
+
+.otp-card{
+    background: whitesmoke;
+    padding: 30px;
+    border-radius: 15px;
+    width: 360px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.otp-box{
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 6px;
+    border: 2px dashed #666;
+    padding: 12px;
+    border-radius: 10px;
+    margin: 15px 0;
+}
